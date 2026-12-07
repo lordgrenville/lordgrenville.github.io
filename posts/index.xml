@@ -174,43 +174,43 @@ Nerd font
 Background
 &lt;a href=&#34;#background&#34; class=&#34;heading-anchor&#34;&gt;#&lt;/a&gt;
 &lt;/h2&gt;
-&lt;p&gt;The custom of reading a passage from the Prophets, the &lt;em&gt;haftorah&lt;/em&gt;, is ancient and obscure. The Talmud deals with it&lt;label for=&#34;sidenote-7&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(7)&lt;/label&gt;
-&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-7&#34; class=&#34;margin-toggle&#34;/&gt;
+&lt;p&gt;The custom of reading a passage from the Prophets, the &lt;em&gt;haftorah&lt;/em&gt;, is ancient and obscure. The Talmud deals with it&lt;label for=&#34;sidenote-1&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(1)&lt;/label&gt;
+&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-1&#34; class=&#34;margin-toggle&#34;/&gt;
 &lt;span class=&#34;sidenote&#34;&gt;
-&lt;span class=&#34;sidenote-number&#34;&gt;(7)&lt;/span&gt;Megilla 31a
+&lt;span class=&#34;sidenote-number&#34;&gt;(1)&lt;/span&gt;Megilla 31a
 &lt;/span&gt;
- but does not elaborate on the source or the reason for the custom. According to one early source&lt;label for=&#34;sidenote-8&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(8)&lt;/label&gt;
-&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-8&#34; class=&#34;margin-toggle&#34;/&gt;
+ but does not elaborate on the source or the reason for the custom. According to one early source&lt;label for=&#34;sidenote-2&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(2)&lt;/label&gt;
+&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-2&#34; class=&#34;margin-toggle&#34;/&gt;
 &lt;span class=&#34;sidenote&#34;&gt;
-&lt;span class=&#34;sidenote-number&#34;&gt;(8)&lt;/span&gt;Tosfos Rid (R’ Yeshaya MiTrani) in &lt;em&gt;Sefer HaMachria&lt;/em&gt; 31
+&lt;span class=&#34;sidenote-number&#34;&gt;(2)&lt;/span&gt;Tosfos Rid (R’ Yeshaya MiTrani) in &lt;em&gt;Sefer HaMachria&lt;/em&gt; 31
 &lt;/span&gt;
 , it is no less old than the custom of public Torah reading itself, traditionally held to have been instituted by Ezra.&lt;/p&gt;
-&lt;p&gt;This post will not shed any light on these questions, but instead answer a far simpler one: how are the haftarot of the annual cycle distributed between the different books of the Prophets? As &amp;ldquo;all are subject to luck, even the Torah scroll in the ark&amp;quot;&lt;label for=&#34;sidenote-9&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(9)&lt;/label&gt;
-&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-9&#34; class=&#34;margin-toggle&#34;/&gt;
+&lt;p&gt;This post will not shed any light on these questions, but instead answer a far simpler one: how are the haftarot of the annual cycle distributed between the different books of the Prophets? As &amp;ldquo;all are subject to luck, even the Torah scroll in the ark&amp;quot;&lt;label for=&#34;sidenote-3&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(3)&lt;/label&gt;
+&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-3&#34; class=&#34;margin-toggle&#34;/&gt;
 &lt;span class=&#34;sidenote&#34;&gt;
-&lt;span class=&#34;sidenote-number&#34;&gt;(9)&lt;/span&gt;Zohar Bamidbar 134a
+&lt;span class=&#34;sidenote-number&#34;&gt;(3)&lt;/span&gt;Zohar Bamidbar 134a
 &lt;/span&gt;
 , which books are fortunate enough to be read more often than others?&lt;/p&gt;
-&lt;p&gt;To this end I put together a &lt;a href=&#34;https://github.com/lordgrenville/haftarot/blob/main/haftarot.csv&#34;&gt;table of the annual readings&lt;/a&gt; and did a quick data analysis&lt;label for=&#34;sidenote-10&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(10)&lt;/label&gt;
-&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-10&#34; class=&#34;margin-toggle&#34;/&gt;
+&lt;p&gt;To this end I put together a &lt;a href=&#34;https://github.com/lordgrenville/haftarot/blob/main/haftarot.csv&#34;&gt;table of the annual readings&lt;/a&gt; and did a quick data analysis&lt;label for=&#34;sidenote-4&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(4)&lt;/label&gt;
+&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-4&#34; class=&#34;margin-toggle&#34;/&gt;
 &lt;span class=&#34;sidenote&#34;&gt;
-&lt;span class=&#34;sidenote-number&#34;&gt;(10)&lt;/span&gt;Code and data to reproduce are available &lt;a href=&#34;https://github.com/lordgrenville/haftarot&#34;&gt;online&lt;/a&gt;. I will gratefully receive any corrections or suggestions.
+&lt;span class=&#34;sidenote-number&#34;&gt;(4)&lt;/span&gt;Code and data to reproduce are available &lt;a href=&#34;https://github.com/lordgrenville/haftarot&#34;&gt;online&lt;/a&gt;. I will gratefully receive any corrections or suggestions.
 &lt;/span&gt;
 . For each book I calculated the number of &lt;em&gt;haftarot&lt;/em&gt; it has, number of chapters, and the ratio of the two (to give a sense of &lt;em&gt;haftorah&lt;/em&gt; frequency relative to size). My takeaways were:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;The biggest single source of haftarot is Yeshayahu. (With the שבע דנחמתא freshly behind us, this may not feel surprising!)&lt;/li&gt;
 &lt;li&gt;When measuring relative to size, Trei Asar as a whole is the largest (scoring 0.36), with multiple haftarot coming from Hoshea, Amos and Zecharia, while the books of Ovadia and Yona are read in their entirety. (Yoel contributes just a snippet at the end of the &lt;em&gt;haftorah&lt;/em&gt; of &lt;em&gt;Shabbos Shuva&lt;/em&gt;, while Nachum, Chavakuk, Tzafania and Chagai are entirely absent.)&lt;/li&gt;
 &lt;li&gt;However, if considered separately, both Malachi (0.67) and Melachim Alef (0.45) have higher scores.&lt;/li&gt;
-&lt;li&gt;If we take “Deutero-Isaiah” (ישיעהו השני)&lt;label for=&#34;sidenote-11&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(11)&lt;/label&gt;
-&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-11&#34; class=&#34;margin-toggle&#34;/&gt;
+&lt;li&gt;If we take “Deutero-Isaiah” (ישיעהו השני)&lt;label for=&#34;sidenote-5&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(5)&lt;/label&gt;
+&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-5&#34; class=&#34;margin-toggle&#34;/&gt;
 &lt;span class=&#34;sidenote&#34;&gt;
-&lt;span class=&#34;sidenote-number&#34;&gt;(11)&lt;/span&gt;Chapters 40-66, which differ from the first part in both style and chronology
+&lt;span class=&#34;sidenote-number&#34;&gt;(5)&lt;/span&gt;Chapters 40-66, which differ from the first part in both style and chronology
 &lt;/span&gt;
  as an independent book, it is the largest single source of haftarot (15, scoring 0.58). In fact, the rest of Yeshayahu has a mere 3 haftarot, giving it the lowest score (0.08) of any book. (But one of these is the famous reading of &lt;em&gt;Shabbos Chazon&lt;/em&gt;, which surely counts for something…)&lt;/li&gt;
-&lt;li&gt;There are roughly twice as many haftarot from the (mostly non-narrative)&lt;label for=&#34;sidenote-12&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(12)&lt;/label&gt;
-&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-12&#34; class=&#34;margin-toggle&#34;/&gt;
+&lt;li&gt;There are roughly twice as many haftarot from the (mostly non-narrative)&lt;label for=&#34;sidenote-6&#34; class=&#34;margin-toggle sidenote-number&#34;&gt;(6)&lt;/label&gt;
+&lt;input type=&#34;checkbox&#34; id=&#34;sidenote-6&#34; class=&#34;margin-toggle&#34;/&gt;
 &lt;span class=&#34;sidenote&#34;&gt;
-&lt;span class=&#34;sidenote-number&#34;&gt;(12)&lt;/span&gt;A generalisation: there are some narrative parts in the Latter Prophets (e.g. Yeshayahu 36, all of Yona), and some non-narrative parts in the Early Prophets.
+&lt;span class=&#34;sidenote-number&#34;&gt;(6)&lt;/span&gt;A generalisation: there are some narrative parts in the Latter Prophets (e.g. Yeshayahu 36, all of Yona), and some non-narrative parts in the Early Prophets.
 &lt;/span&gt;
  Latter Prophets compared to the Early Prophets (50 vs 26). This is partly due to their greater length, and partly, I suspect, because it is harder to find thematic overlap between narrative prophecies and the weekly Torah portions.&lt;/li&gt;
 &lt;/ul&gt;
@@ -683,8 +683,8 @@ a repository called MELPA, but can also come from the web (eg GitHub), you put t
       <pubDate>Mon, 25 May 2020 00:00:00 +0000</pubDate>
       
       <guid>https://lordgrenville.github.io/posts/gifts/</guid>
-      <description>&lt;p&gt;I recently read the book &lt;a href=&#34;https://www.goodreads.com/book/show/160171.Just_for_Fun&#34;&gt;Just for Fun&lt;/a&gt;, a lot of which focuses on Linus Torvalds&amp;rsquo; battle for his operating system, Linux, to be &amp;ldquo;Open Source&amp;rdquo; software. Open Source doesn&amp;rsquo;t mean free; but it  means that the software&amp;rsquo;s code (the source) is freely available, so anyone can copy it. Thus there&amp;rsquo;s no viable business in selling the code, but there could be in supplying and installing the software for less tech-savvy users, or in ancillary services such as support. At the time, the &lt;em&gt;bête noire&lt;/em&gt; of OS was Bill Gates, who made a reasonable argument: OS software made it hard to earn a living from software, meaning worse quality for everybody. Yet today OS has basically won out, with even Microsoft embracing Linux and &lt;a href=&#34;https://github.com/microsoft?q=license%3Agpl-3.0+license%3Amit&amp;amp;type=&amp;amp;language=&#34;&gt;open-sourcing&lt;/a&gt; hundreds of projects. So how does the Open Source world square the circle of making it pay?&lt;/p&gt;
-&lt;p&gt;This reminds me of something the financial writer Matt Levine says about the &lt;a href=&#34;https://www.bloomberg.com/opinion/articles/2017-05-02/litvaking-and-lending&#34;&gt;gift economy&lt;/a&gt; (based on the essay &lt;a href=&#34;https://en.wikipedia.org/wiki/The_Gift_(essay)&#34;&gt;&lt;em&gt;The Gift&lt;/em&gt;&lt;/a&gt; by the anthropologist Marcel Mauss). At a basic level, people trade goods based on pure financial value; but at a very large scale - say, an oil-and-gas company is looking for bankers to facilitate an acquisition - decisions are made much more based on gifts and relationships, which are not anchored in pure economic rationality. For example, the bank may gift the company&amp;rsquo;s decision-makers watches or fancy dinners or golfing weekends, in the hope that at some later point, they will remember them for some major deal (never as an explicit &lt;em&gt;quid pro quo&lt;/em&gt;, which would seem distatestful to both sides).&lt;/p&gt;
+      <description>&lt;p&gt;I recently read the book &lt;a href=&#34;https://www.goodreads.com/book/show/160171.Just_for_Fun&#34;&gt;Just for Fun&lt;/a&gt;, a lot of which focuses on Linus Torvalds&amp;rsquo; battle for his operating system, Linux, to be &amp;ldquo;Open Source&amp;rdquo; software. Open Source doesn&amp;rsquo;t mean free; but it  means that the software&amp;rsquo;s code (the source) is freely available, so anyone can copy it. Thus there&amp;rsquo;s no viable business in selling the code, but there could be in supplying and installing the software for less tech-savvy users, or in ancillary services such as support. At the time, the &lt;em&gt;bête noire&lt;/em&gt; of OS was Bill Gates, who made a reasonable argument: OS software made it hard to earn a living from software, meaning worse quality for everybody. Yet today OS has basically won out, with even Microsoft embracing Linux and &lt;a href=&#34;https://github.com/microsoft?q=license%3Agpl-3.0&amp;#43;license%3Amit&amp;amp;type=&amp;amp;language=&#34;&gt;open-sourcing&lt;/a&gt; hundreds of projects. So how does the Open Source world square the circle of making it pay?&lt;/p&gt;
+&lt;p&gt;This reminds me of something the financial writer Matt Levine says about the &lt;a href=&#34;https://www.bloomberg.com/opinion/articles/2017-05-02/litvaking-and-lending&#34;&gt;gift economy&lt;/a&gt; (based on the essay &lt;a href=&#34;https://en.wikipedia.org/wiki/The_Gift_%28essay%29&#34;&gt;&lt;em&gt;The Gift&lt;/em&gt;&lt;/a&gt; by the anthropologist Marcel Mauss). At a basic level, people trade goods based on pure financial value; but at a very large scale - say, an oil-and-gas company is looking for bankers to facilitate an acquisition - decisions are made much more based on gifts and relationships, which are not anchored in pure economic rationality. For example, the bank may gift the company&amp;rsquo;s decision-makers watches or fancy dinners or golfing weekends, in the hope that at some later point, they will remember them for some major deal (never as an explicit &lt;em&gt;quid pro quo&lt;/em&gt;, which would seem distatestful to both sides).&lt;/p&gt;
 &lt;p&gt;In some ways the software world has moved toward this model. Companies want to hire star developers, and to do so try to impress them with their friendliness toward open-source, perhaps through sponsorships or by allowing some of their employees to contribute to open-source projects on company time. They may also open up some of their own source code, usually from side projects which aren&amp;rsquo;t part of their main business model, or as a way to tempt customers to integrate into their ecosystem. On the developer side, a beginner programmer may contribute to an open-source project related to her specialty as a way of making an name for herself. In each case, these are not transactions based on economic value, but part of a more sophisticated ritual in which each side hopes to gain, but is able to talk in terms of lofty values such as the good of the community, gift-giving, and generally a world free of grubby pecuniary thoughts.&lt;/p&gt;
 &lt;p&gt;Of course, as &lt;a href=&#34;https://twitter.com/wesmckinn/status/1237488666425131011&#34;&gt;this complaint&lt;/a&gt; (representative of many others) shows, in practice the model doesn&amp;rsquo;t  work as well as we might hope.&lt;/p&gt;
 </description>
